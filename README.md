@@ -1,7 +1,7 @@
 # Baseball Analytics Portfolio
 
 Applied analytics and Bayesian modeling projects by **Luke Wolff**, Director of Operations &
-Analytics at BSF Performance, a baseball training facility.
+R&D Coordinator at BSF Performance, a baseball and softball training facility.
 
 Every project here started from a real question at the facility: is a retest change real,
 can every number in a coach report be trusted, how should a pitcher's velocity develop. The
@@ -23,7 +23,7 @@ many athletes, never an individual.
 
 | # | Project | Question | Data | Status |
 |---|---|---|---|---|
-| 13 | [Data Quality Layer](13-data-quality/) ([write-up](13-data-quality/report.html)) | Can every number in a report be trusted, and how do we know? | Synthetic | Checks and tests done; real-data run in progress |
+| 13 | [Data Quality Layer](13-data-quality/) ([write-up](13-data-quality/report.html)) | Can every number in a report be trusted, and how do we know? | Synthetic | Done, including a run on the real archive |
 
 ## Stack
 
